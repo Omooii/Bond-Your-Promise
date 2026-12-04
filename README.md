@@ -5,7 +5,7 @@
 - **Live realm (Gno.land Onyx testnet):** https://onyx.testnets.gno.land/r/g125ulguluc3mdxjatrkd4f4aqdpfkw64gqlxj83/promisebond
 - **Realm path:** `gno.land/r/g125ulguluc3mdxjatrkd4f4aqdpfkw64gqlxj83/promisebond`
 - **Network:** Onyx testnet (`onyx-1`) only. Test GNOT has no mainnet value.
-- **Demo video:** [`video/bond-your-promise-onyx-demo-male-voice-2026-12-04.mp4`](video/bond-your-promise-onyx-demo-male-voice-2026-12-04.mp4) — 80 seconds, real Onyx fulfil and breach transactions, clear male English narration with exact-match captions. Public video upload is still pending; the file in this repo is the final cut.
+- **Demo video:** [Bond Your Promise, Build Your Name | Live GNOT Demo on Gno.land Onyx](https://youtu.be/gW2Kv88vPj4) — 80 seconds, real Onyx fulfil and breach transactions, clear male English narration with exact-match captions. The same final cut is in [`video/`](video/).
 - **Tests:** formatter and linter pass; **11/11 unit tests pass** (see [`evidence/test-output-2026-12-04.txt`](evidence/test-output-2026-12-04.txt)).
 
 ![Demo contact sheet: test proof, live deployment, bond locked, proof submitted, fulfil, breach, public record, gnoweb receipt](video/male-voice-contact-sheet.jpg)
