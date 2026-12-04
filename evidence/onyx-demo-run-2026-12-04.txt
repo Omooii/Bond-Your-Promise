@@ -1,0 +1,164 @@
+
+== balance ==
+height: 0
+data: "95534300ugnot"
+
+
+== balance ==
+height: 0
+data: "1000000ugnot"
+
+
+== balance ==
+height: 0
+data: ""
+
+
+== balance ==
+height: 0
+data: "1000000ugnot"
+
+
+== query ==
+height: 0
+data: ("{\"pacts\":0,\"total_locked_ugnot\":0}" string)
+
+
+== create_pact_1 ==
+(1 int)
+
+
+OK!
+GAS WANTED: 10000000
+GAS USED:   5994401
+HEIGHT:     1609759
+STORAGE DELTA:  4957 bytes
+STORAGE FEE:    495700ugnot
+TOTAL TX COST:  505700ugnot
+EVENTS:     [{"from":"g125ulguluc3mdxjatrkd4f4aqdpfkw64gqlxj83","to":"g13nfpdkjjmuaepxevhwppkjsgp8yns28d36rww2","coins":[{"denom":"ugnot","amount":1000000}]},{"bytes_delta":4957,"fee_delta":{"denom":"ugnot","amount":495700},"pkg_path":"gno.land/r/g125ulguluc3mdxjatrkd4f4aqdpfkw64gqlxj83/promisebond"}]
+INFO:       
+TX HASH:    4sD0GcRzZ51GG685uLi2EK5jV7TLcQUyhaaQOubD5pc=
+Enter password.
+
+
+== submit_proof_1 ==
+
+
+
+OK!
+GAS WANTED: 10000000
+GAS USED:   5048414
+HEIGHT:     1609760
+STORAGE DELTA:  176 bytes
+STORAGE FEE:    17600ugnot
+TOTAL TX COST:  27600ugnot
+EVENTS:     [{"bytes_delta":176,"fee_delta":{"denom":"ugnot","amount":17600},"pkg_path":"gno.land/r/g125ulguluc3mdxjatrkd4f4aqdpfkw64gqlxj83/promisebond"}]
+INFO:       
+TX HASH:    V3zzGeXLVJ5FWQlLbpQ52OuByBsVKcfuya6QVE/GrTs=
+Enter password.
+
+
+== fulfil_1 ==
+
+
+
+OK!
+GAS WANTED: 10000000
+GAS USED:   6635075
+HEIGHT:     1609761
+STORAGE DELTA:  84 bytes
+STORAGE FEE:    8400ugnot
+TOTAL TX COST:  18400ugnot
+EVENTS:     [{"from":"g13nfpdkjjmuaepxevhwppkjsgp8yns28d36rww2","to":"g125ulguluc3mdxjatrkd4f4aqdpfkw64gqlxj83","coins":[{"denom":"ugnot","amount":1000000}]},{"bytes_delta":84,"fee_delta":{"denom":"ugnot","amount":8400},"pkg_path":"gno.land/r/g125ulguluc3mdxjatrkd4f4aqdpfkw64gqlxj83/promisebond"}]
+INFO:       
+TX HASH:    B5gJJX4tGn8b5sUdy5KUS8msvCYQoQV5epTz2CDikOs=
+Enter password.
+
+
+== create_pact_2 ==
+(2 int)
+
+
+OK!
+GAS WANTED: 10000000
+GAS USED:   6199118
+HEIGHT:     1609762
+STORAGE DELTA:  3810 bytes
+STORAGE FEE:    381000ugnot
+TOTAL TX COST:  391000ugnot
+EVENTS:     [{"from":"g125ulguluc3mdxjatrkd4f4aqdpfkw64gqlxj83","to":"g13nfpdkjjmuaepxevhwppkjsgp8yns28d36rww2","coins":[{"denom":"ugnot","amount":1000000}]},{"bytes_delta":3810,"fee_delta":{"denom":"ugnot","amount":381000},"pkg_path":"gno.land/r/g125ulguluc3mdxjatrkd4f4aqdpfkw64gqlxj83/promisebond"}]
+INFO:       
+TX HASH:    dbPnE/TXWQVaby8poP+D3THYRcLefBbqmSfx6kGAd4g=
+Enter password.
+
+
+== submit_proof_2 ==
+
+
+
+OK!
+GAS WANTED: 10000000
+GAS USED:   5261552
+HEIGHT:     1609763
+STORAGE DELTA:  129 bytes
+STORAGE FEE:    12900ugnot
+TOTAL TX COST:  22900ugnot
+EVENTS:     [{"bytes_delta":129,"fee_delta":{"denom":"ugnot","amount":12900},"pkg_path":"gno.land/r/g125ulguluc3mdxjatrkd4f4aqdpfkw64gqlxj83/promisebond"}]
+INFO:       
+TX HASH:    Z7Hce8gI2h/ZhnrvJjGuyHWPkXiEDbsZDKZ0oM2AbZg=
+Enter password.
+
+
+== breach_2 ==
+
+
+
+OK!
+GAS WANTED: 10000000
+GAS USED:   7157707
+HEIGHT:     1609764
+STORAGE DELTA:  64 bytes
+STORAGE FEE:    6400ugnot
+TOTAL TX COST:  16400ugnot
+EVENTS:     [{"from":"g13nfpdkjjmuaepxevhwppkjsgp8yns28d36rww2","to":"g1e0u8x74wn34cy6lwq8na2hr3yghka3maavzqqf","coins":[{"denom":"ugnot","amount":1000000}]},{"bytes_delta":64,"fee_delta":{"denom":"ugnot","amount":6400},"pkg_path":"gno.land/r/g125ulguluc3mdxjatrkd4f4aqdpfkw64gqlxj83/promisebond"}]
+INFO:       
+TX HASH:    lYK7kcx2Rc9FnzuLW1HjUJ26gJ+JOCGJye/ZyAjeg3w=
+Enter password.
+
+
+== query ==
+height: 0
+data: ("{\"id\":1,\"maker\":\"g125ulguluc3mdxjatrkd4f4aqdpfkw64gqlxj83\",\"verifier\":\"g1xdge3za5ucjt04p5nlfdkgckq6l0tam6y3sdl4\",\"counterparty\":\"g1e0u8x74wn34cy6lwq8na2hr3yghka3maavzqqf\",\"title\":\"Ship the real Onyx demo\",\"terms\":\"Submit proof of the live realm before the deadline\",\"bond_ugnot\":1000000,\"created_unix\":1796352063,\"deadline_unix\":1796355661,\"status\":\"fulfilled\",\"proof_hash\":\"sha256:onyx-demo-proof\",\"proof_uri\":\"https://onyx.testnets.gno.land/r/g125ulguluc3mdxjatrkd4f4aqdpfkw64gqlxj83/promisebond\",\"proof_unix\":1796352067,\"closed_unix\":1796352071,\"payout_to\":\"g125ulguluc3mdxjatrkd4f4aqdpfkw64gqlxj83\"}" string)
+
+
+== query ==
+height: 0
+data: ("{\"id\":2,\"maker\":\"g125ulguluc3mdxjatrkd4f4aqdpfkw64gqlxj83\",\"verifier\":\"g1xdge3za5ucjt04p5nlfdkgckq6l0tam6y3sdl4\",\"counterparty\":\"g1e0u8x74wn34cy6lwq8na2hr3yghka3maavzqqf\",\"title\":\"Deliver the second report\",\"terms\":\"Submit the report proof before the deadline\",\"bond_ugnot\":1000000,\"created_unix\":1796352074,\"deadline_unix\":1796355673,\"status\":\"breached\",\"proof_hash\":\"sha256:invalid-proof\",\"proof_uri\":\"https://example.invalid/invalid\",\"proof_unix\":1796352077,\"closed_unix\":1796352081,\"payout_to\":\"g1e0u8x74wn34cy6lwq8na2hr3yghka3maavzqqf\"}" string)
+
+
+== query ==
+height: 0
+data: ("{\"address\":\"g125ulguluc3mdxjatrkd4f4aqdpfkw64gqlxj83\",\"kept\":1,\"broken\":1,\"cancelled\":0,\"timed_out\":0,\"bonded_ugnot\":2000000,\"returned_ugnot\":1000000,\"forfeited_ugnot\":1000000}" string)
+
+
+== query ==
+height: 0
+data: ("{\"pacts\":2,\"total_locked_ugnot\":0}" string)
+
+
+== balance ==
+height: 0
+data: "93587100ugnot"
+
+
+== balance ==
+height: 0
+data: "965200ugnot"
+
+
+== balance ==
+height: 0
+data: "1000000ugnot"
+
+
+Evidence written to evidence/onyx-demo.json

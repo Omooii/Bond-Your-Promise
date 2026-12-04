@@ -1,0 +1,18 @@
+height: 0
+data: # Bond Your Promise, Build Your Name
+
+**Lock GNOT behind a commitment. Keep it and build public standing; break it and compensate the person who relied on you.**
+
+Testnet realm. The maker funds the bond, a distinct verifier checks proof, and a distinct counterparty receives the bond if the promise breaks. The realm takes no fee.
+
+[Create a pact](/r/g125ulguluc3mdxjatrkd4f4aqdpfkw64gqlxj83/promisebond$help&func=CreatePact)
+
+Pacts created: **2** · Currently locked: **0 GNOT**
+
+## Latest pacts
+
+| ID | Promise | Maker | Bond | Status |
+|---|---|---|---|---|
+| [2](/r/g125ulguluc3mdxjatrkd4f4aqdpfkw64gqlxj83/promisebond:pact/2) | Deliver the second report | `g125ulg…xj83` | 1 GNOT | breached |
+| [1](/r/g125ulguluc3mdxjatrkd4f4aqdpfkw64gqlxj83/promisebond:pact/1) | Ship the real Onyx demo | `g125ulg…xj83` | 1 GNOT | fulfilled |
+

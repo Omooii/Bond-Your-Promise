@@ -1,0 +1,15 @@
+Bond your promise, build your name. This is live on the Gno land Onyx testnet.
+
+First, the proof. Formatting, lint, and eleven of eleven tests passed. Then the realm was deployed.
+
+Action one. The maker locks one test GNOT and creates pact one.
+
+The maker submits proof before the deadline.
+
+The verifier fulfils the pact. One GNOT returns to the maker.
+
+Action two. The proof is invalid, so the verifier declares breach and the counterparty receives one GNOT.
+
+The public record now shows one kept promise and one broken promise. Nothing remains locked.
+
+Anyone can verify the live realm, both pacts, and the public record on gnoweb.

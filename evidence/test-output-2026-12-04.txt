@@ -1,0 +1,34 @@
+=== RUN   TestFulfilReturnsBondAndBuildsRecord
+--- PASS: TestFulfilReturnsBondAndBuildsRecord (0.01s)
+--- GAS:  11274534
+=== RUN   TestBreachPaysCounterparty
+--- PASS: TestBreachPaysCounterparty (0.00s)
+--- GAS:  2187505
+=== RUN   TestTimeoutWithoutProofPaysCounterparty
+--- PASS: TestTimeoutWithoutProofPaysCounterparty (0.00s)
+--- GAS:  1844026
+=== RUN   TestVerifierSilenceAfterProofRefundsMaker
+--- PASS: TestVerifierSilenceAfterProofRefundsMaker (0.00s)
+--- GAS:  2411378
+=== RUN   TestUnauthorizedVerifierCannotFulfil
+--- PASS: TestUnauthorizedVerifierCannotFulfil (0.00s)
+--- GAS:  1953074
+=== RUN   TestDoubleClaimAborts
+--- PASS: TestDoubleClaimAborts (0.00s)
+--- GAS:  2701553
+=== RUN   TestExpiredProofAborts
+--- PASS: TestExpiredProofAborts (0.00s)
+--- GAS:  1668370
+=== RUN   TestMutualCancelRefundsMaker
+--- PASS: TestMutualCancelRefundsMaker (0.00s)
+--- GAS:  2564925
+=== RUN   TestCreateValidationAndPaymentGuards
+--- PASS: TestCreateValidationAndPaymentGuards (0.00s)
+--- GAS:  1670700
+=== RUN   TestRenderEscapesUserText
+--- PASS: TestRenderEscapesUserText (0.00s)
+--- GAS:  5939340
+=== RUN   TestLateBreachAndCancelAbort
+--- PASS: TestLateBreachAndCancelAbort (0.00s)
+--- GAS:  2524992
+ok      . 	2.38s

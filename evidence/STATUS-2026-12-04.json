@@ -1,0 +1,44 @@
+{
+  "approved_title": "Bond Your Promise, Build Your Name",
+  "network": "onyx-1",
+  "rpc": "https://rpc.onyx.testnets.gno.land:443",
+  "maker": "g125ulguluc3mdxjatrkd4f4aqdpfkw64gqlxj83",
+  "verifier": "g1xdge3za5ucjt04p5nlfdkgckq6l0tam6y3sdl4",
+  "counterparty": "g1e0u8x74wn34cy6lwq8na2hr3yghka3maavzqqf",
+  "pkgpath": "gno.land/r/g125ulguluc3mdxjatrkd4f4aqdpfkw64gqlxj83/promisebond",
+  "gnoweb": "https://onyx.testnets.gno.land/r/g125ulguluc3mdxjatrkd4f4aqdpfkw64gqlxj83/promisebond",
+  "deployed": true,
+  "toolchain": "v1.8.1-rc.1",
+  "source_commit": "296f29ac3a70e2110bdc84c0975aa43625b31132",
+  "fmt_lint_pass": true,
+  "tests_executed": true,
+  "tests_passed": 11,
+  "tests_total": 11,
+  "balances_ugnot_final": {
+    "maker": 93587100,
+    "verifier": 965200,
+    "counterparty": 1000000
+  },
+  "profile": {
+    "kept": 1,
+    "broken": 1,
+    "bonded_ugnot": 2000000,
+    "returned_ugnot": 1000000,
+    "forfeited_ugnot": 1000000
+  },
+  "stats": {
+    "pacts": 2,
+    "total_locked_ugnot": 0
+  },
+  "tx_hashes": {
+    "fund_verifier_gas": "VdeW8P5AXxI5sB536DU0b36f3tzpIN19NxqdgtcHo6o=",
+    "deploy": "ScUEgxT1Hy6PrMI786flNTg+cBjQrX7tNqzVzM8mNzM=",
+    "create_pact_1": "4sD0GcRzZ51GG685uLi2EK5jV7TLcQUyhaaQOubD5pc=",
+    "submit_proof_1": "V3zzGeXLVJ5FWQlLbpQ52OuByBsVKcfuya6QVE/GrTs=",
+    "fulfil_1": "B5gJJX4tGn8b5sUdy5KUS8msvCYQoQV5epTz2CDikOs=",
+    "create_pact_2": "dbPnE/TXWQVaby8poP+D3THYRcLefBbqmSfx6kGAd4g=",
+    "submit_proof_2": "Z7Hce8gI2h/ZhnrvJjGuyHWPkXiEDbsZDKZ0oM2AbZg=",
+    "breach_2": "lYK7kcx2Rc9FnzuLW1HjUJ26gJ+JOCGJye/ZyAjeg3w="
+  },
+  "blockers": []
+}

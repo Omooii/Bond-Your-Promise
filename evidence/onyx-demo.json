@@ -1,0 +1,112 @@
+{
+  "network": "onyx-1",
+  "pkgpath": "gno.land/r/g125ulguluc3mdxjatrkd4f4aqdpfkw64gqlxj83/promisebond",
+  "maker": "g125ulguluc3mdxjatrkd4f4aqdpfkw64gqlxj83",
+  "verifier": "g1xdge3za5ucjt04p5nlfdkgckq6l0tam6y3sdl4",
+  "counterparty": "g1e0u8x74wn34cy6lwq8na2hr3yghka3maavzqqf",
+  "steps": [
+    {
+      "label": "balance",
+      "tx_hash": null,
+      "output_tail": "height: 0\ndata: \"95534300ugnot\"\n"
+    },
+    {
+      "label": "balance",
+      "tx_hash": null,
+      "output_tail": "height: 0\ndata: \"1000000ugnot\"\n"
+    },
+    {
+      "label": "balance",
+      "tx_hash": null,
+      "output_tail": "height: 0\ndata: \"\"\n"
+    },
+    {
+      "label": "balance",
+      "tx_hash": null,
+      "output_tail": "height: 0\ndata: \"1000000ugnot\"\n"
+    },
+    {
+      "label": "query",
+      "tx_hash": null,
+      "output_tail": "height: 0\ndata: (\"{\\\"pacts\\\":0,\\\"total_locked_ugnot\\\":0}\" string)\n"
+    },
+    {
+      "label": "fund_verifier_gas",
+      "tx_hash": "VdeW8P5AXxI5sB536DU0b36f3tzpIN19NxqdgtcHo6o=",
+      "output_tail": "1 GNOT test gas sent from maker to verifier"
+    },
+    {
+      "label": "deploy",
+      "tx_hash": "ScUEgxT1Hy6PrMI786flNTg+cBjQrX7tNqzVzM8mNzM=",
+      "output_tail": "Realm deployed on Onyx; package enabled after GPAS delay"
+    },
+    {
+      "label": "create_pact_1",
+      "tx_hash": "4sD0GcRzZ51GG685uLi2EK5jV7TLcQUyhaaQOubD5pc=",
+      "output_tail": "(1 int)\n\n\nOK!\nGAS WANTED: 10000000\nGAS USED:   5994401\nHEIGHT:     1609759\nSTORAGE DELTA:  4957 bytes\nSTORAGE FEE:    495700ugnot\nTOTAL TX COST:  505700ugnot\nEVENTS:     [{\"from\":\"g125ulguluc3mdxjatrkd4f4aqdpfkw64gqlxj83\",\"to\":\"g13nfpdkjjmuaepxevhwppkjsgp8yns28d36rww2\",\"coins\":[{\"denom\":\"ugnot\",\"amount\":1000000}]},{\"bytes_delta\":4957,\"fee_delta\":{\"denom\":\"ugnot\",\"amount\":495700},\"pkg_path\":\"gno.land/r/g125ulguluc3mdxjatrkd4f4aqdpfkw64gqlxj83/promisebond\"}]\nINFO:       \nTX HASH:    4sD0GcRzZ51GG685uLi2EK5jV7TLcQUyhaaQOubD5pc=\nEnter password.\n"
+    },
+    {
+      "label": "submit_proof_1",
+      "tx_hash": "V3zzGeXLVJ5FWQlLbpQ52OuByBsVKcfuya6QVE/GrTs=",
+      "output_tail": "\n\n\nOK!\nGAS WANTED: 10000000\nGAS USED:   5048414\nHEIGHT:     1609760\nSTORAGE DELTA:  176 bytes\nSTORAGE FEE:    17600ugnot\nTOTAL TX COST:  27600ugnot\nEVENTS:     [{\"bytes_delta\":176,\"fee_delta\":{\"denom\":\"ugnot\",\"amount\":17600},\"pkg_path\":\"gno.land/r/g125ulguluc3mdxjatrkd4f4aqdpfkw64gqlxj83/promisebond\"}]\nINFO:       \nTX HASH:    V3zzGeXLVJ5FWQlLbpQ52OuByBsVKcfuya6QVE/GrTs=\nEnter password.\n"
+    },
+    {
+      "label": "fulfil_1",
+      "tx_hash": "B5gJJX4tGn8b5sUdy5KUS8msvCYQoQV5epTz2CDikOs=",
+      "output_tail": "\n\n\nOK!\nGAS WANTED: 10000000\nGAS USED:   6635075\nHEIGHT:     1609761\nSTORAGE DELTA:  84 bytes\nSTORAGE FEE:    8400ugnot\nTOTAL TX COST:  18400ugnot\nEVENTS:     [{\"from\":\"g13nfpdkjjmuaepxevhwppkjsgp8yns28d36rww2\",\"to\":\"g125ulguluc3mdxjatrkd4f4aqdpfkw64gqlxj83\",\"coins\":[{\"denom\":\"ugnot\",\"amount\":1000000}]},{\"bytes_delta\":84,\"fee_delta\":{\"denom\":\"ugnot\",\"amount\":8400},\"pkg_path\":\"gno.land/r/g125ulguluc3mdxjatrkd4f4aqdpfkw64gqlxj83/promisebond\"}]\nINFO:       \nTX HASH:    B5gJJX4tGn8b5sUdy5KUS8msvCYQoQV5epTz2CDikOs=\nEnter password.\n"
+    },
+    {
+      "label": "create_pact_2",
+      "tx_hash": "dbPnE/TXWQVaby8poP+D3THYRcLefBbqmSfx6kGAd4g=",
+      "output_tail": "(2 int)\n\n\nOK!\nGAS WANTED: 10000000\nGAS USED:   6199118\nHEIGHT:     1609762\nSTORAGE DELTA:  3810 bytes\nSTORAGE FEE:    381000ugnot\nTOTAL TX COST:  391000ugnot\nEVENTS:     [{\"from\":\"g125ulguluc3mdxjatrkd4f4aqdpfkw64gqlxj83\",\"to\":\"g13nfpdkjjmuaepxevhwppkjsgp8yns28d36rww2\",\"coins\":[{\"denom\":\"ugnot\",\"amount\":1000000}]},{\"bytes_delta\":3810,\"fee_delta\":{\"denom\":\"ugnot\",\"amount\":381000},\"pkg_path\":\"gno.land/r/g125ulguluc3mdxjatrkd4f4aqdpfkw64gqlxj83/promisebond\"}]\nINFO:       \nTX HASH:    dbPnE/TXWQVaby8poP+D3THYRcLefBbqmSfx6kGAd4g=\nEnter password.\n"
+    },
+    {
+      "label": "submit_proof_2",
+      "tx_hash": "Z7Hce8gI2h/ZhnrvJjGuyHWPkXiEDbsZDKZ0oM2AbZg=",
+      "output_tail": "\n\n\nOK!\nGAS WANTED: 10000000\nGAS USED:   5261552\nHEIGHT:     1609763\nSTORAGE DELTA:  129 bytes\nSTORAGE FEE:    12900ugnot\nTOTAL TX COST:  22900ugnot\nEVENTS:     [{\"bytes_delta\":129,\"fee_delta\":{\"denom\":\"ugnot\",\"amount\":12900},\"pkg_path\":\"gno.land/r/g125ulguluc3mdxjatrkd4f4aqdpfkw64gqlxj83/promisebond\"}]\nINFO:       \nTX HASH:    Z7Hce8gI2h/ZhnrvJjGuyHWPkXiEDbsZDKZ0oM2AbZg=\nEnter password.\n"
+    },
+    {
+      "label": "breach_2",
+      "tx_hash": "lYK7kcx2Rc9FnzuLW1HjUJ26gJ+JOCGJye/ZyAjeg3w=",
+      "output_tail": "\n\n\nOK!\nGAS WANTED: 10000000\nGAS USED:   7157707\nHEIGHT:     1609764\nSTORAGE DELTA:  64 bytes\nSTORAGE FEE:    6400ugnot\nTOTAL TX COST:  16400ugnot\nEVENTS:     [{\"from\":\"g13nfpdkjjmuaepxevhwppkjsgp8yns28d36rww2\",\"to\":\"g1e0u8x74wn34cy6lwq8na2hr3yghka3maavzqqf\",\"coins\":[{\"denom\":\"ugnot\",\"amount\":1000000}]},{\"bytes_delta\":64,\"fee_delta\":{\"denom\":\"ugnot\",\"amount\":6400},\"pkg_path\":\"gno.land/r/g125ulguluc3mdxjatrkd4f4aqdpfkw64gqlxj83/promisebond\"}]\nINFO:       \nTX HASH:    lYK7kcx2Rc9FnzuLW1HjUJ26gJ+JOCGJye/ZyAjeg3w=\nEnter password.\n"
+    },
+    {
+      "label": "query",
+      "tx_hash": null,
+      "output_tail": "height: 0\ndata: (\"{\\\"id\\\":1,\\\"maker\\\":\\\"g125ulguluc3mdxjatrkd4f4aqdpfkw64gqlxj83\\\",\\\"verifier\\\":\\\"g1xdge3za5ucjt04p5nlfdkgckq6l0tam6y3sdl4\\\",\\\"counterparty\\\":\\\"g1e0u8x74wn34cy6lwq8na2hr3yghka3maavzqqf\\\",\\\"title\\\":\\\"Ship the real Onyx demo\\\",\\\"terms\\\":\\\"Submit proof of the live realm before the deadline\\\",\\\"bond_ugnot\\\":1000000,\\\"created_unix\\\":1796352063,\\\"deadline_unix\\\":1796355661,\\\"status\\\":\\\"fulfilled\\\",\\\"proof_hash\\\":\\\"sha256:onyx-demo-proof\\\",\\\"proof_uri\\\":\\\"https://onyx.testnets.gno.land/r/g125ulguluc3mdxjatrkd4f4aqdpfkw64gqlxj83/promisebond\\\",\\\"proof_unix\\\":1796352067,\\\"closed_unix\\\":1796352071,\\\"payout_to\\\":\\\"g125ulguluc3mdxjatrkd4f4aqdpfkw64gqlxj83\\\"}\" string)\n"
+    },
+    {
+      "label": "query",
+      "tx_hash": null,
+      "output_tail": "height: 0\ndata: (\"{\\\"id\\\":2,\\\"maker\\\":\\\"g125ulguluc3mdxjatrkd4f4aqdpfkw64gqlxj83\\\",\\\"verifier\\\":\\\"g1xdge3za5ucjt04p5nlfdkgckq6l0tam6y3sdl4\\\",\\\"counterparty\\\":\\\"g1e0u8x74wn34cy6lwq8na2hr3yghka3maavzqqf\\\",\\\"title\\\":\\\"Deliver the second report\\\",\\\"terms\\\":\\\"Submit the report proof before the deadline\\\",\\\"bond_ugnot\\\":1000000,\\\"created_unix\\\":1796352074,\\\"deadline_unix\\\":1796355673,\\\"status\\\":\\\"breached\\\",\\\"proof_hash\\\":\\\"sha256:invalid-proof\\\",\\\"proof_uri\\\":\\\"https://example.invalid/invalid\\\",\\\"proof_unix\\\":1796352077,\\\"closed_unix\\\":1796352081,\\\"payout_to\\\":\\\"g1e0u8x74wn34cy6lwq8na2hr3yghka3maavzqqf\\\"}\" string)\n"
+    },
+    {
+      "label": "query",
+      "tx_hash": null,
+      "output_tail": "height: 0\ndata: (\"{\\\"address\\\":\\\"g125ulguluc3mdxjatrkd4f4aqdpfkw64gqlxj83\\\",\\\"kept\\\":1,\\\"broken\\\":1,\\\"cancelled\\\":0,\\\"timed_out\\\":0,\\\"bonded_ugnot\\\":2000000,\\\"returned_ugnot\\\":1000000,\\\"forfeited_ugnot\\\":1000000}\" string)\n"
+    },
+    {
+      "label": "query",
+      "tx_hash": null,
+      "output_tail": "height: 0\ndata: (\"{\\\"pacts\\\":2,\\\"total_locked_ugnot\\\":0}\" string)\n"
+    },
+    {
+      "label": "balance",
+      "tx_hash": null,
+      "output_tail": "height: 0\ndata: \"93587100ugnot\"\n"
+    },
+    {
+      "label": "balance",
+      "tx_hash": null,
+      "output_tail": "height: 0\ndata: \"965200ugnot\"\n"
+    },
+    {
+      "label": "balance",
+      "tx_hash": null,
+      "output_tail": "height: 0\ndata: \"1000000ugnot\"\n"
+    }
+  ],
+  "pact_fulfilled": 1,
+  "pact_breached": 2,
+  "gnoweb": "https://onyx.testnets.gno.land/r/g125ulguluc3mdxjatrkd4f4aqdpfkw64gqlxj83/promisebond"
+}

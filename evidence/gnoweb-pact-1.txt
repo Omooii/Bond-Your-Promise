@@ -1,0 +1,22 @@
+height: 0
+data: [← All pacts](/r/g125ulguluc3mdxjatrkd4f4aqdpfkw64gqlxj83/promisebond)
+
+# Ship the real Onyx demo
+
+**Status: fulfilled**
+
+| Field | Value |
+|---|---|
+| Maker | `g125ulguluc3mdxjatrkd4f4aqdpfkw64gqlxj83` |
+| Verifier | `g1xdge3za5ucjt04p5nlfdkgckq6l0tam6y3sdl4` |
+| Counterparty | `g1e0u8x74wn34cy6lwq8na2hr3yghka3maavzqqf` |
+| Bond | 1 GNOT |
+| Deadline | 04 Dec 26 03:41 UTC |
+| Terms | Submit proof of the live realm before the deadline |
+| Proof hash | `sha256:onyx-demo-proof` |
+| Proof URI | https://onyx\.testnets\.gno\.land/r/g125ulguluc3mdxjatrkd4f4aqdpfkw64gqlxj83/promisebond |
+| Payout to | `g125ulguluc3mdxjatrkd4f4aqdpfkw64gqlxj83` |
+
+[Makers public record](/r/g125ulguluc3mdxjatrkd4f4aqdpfkw64gqlxj83/promisebond:profile/g125ulguluc3mdxjatrkd4f4aqdpfkw64gqlxj83)
+
+

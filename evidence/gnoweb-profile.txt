@@ -1,0 +1,13 @@
+height: 0
+data: [← All pacts](/r/g125ulguluc3mdxjatrkd4f4aqdpfkw64gqlxj83/promisebond)
+
+# Public promise record
+
+`g125ulguluc3mdxjatrkd4f4aqdpfkw64gqlxj83`
+
+| Kept | Broken | Cancelled | Timed out |
+|---|---|---|---|
+| 1 | 1 | 0 | 0 |
+
+Bonded: **2 GNOT** · Returned: **1 GNOT** · Forfeited: **1 GNOT**
+

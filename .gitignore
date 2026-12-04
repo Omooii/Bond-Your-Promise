@@ -1,0 +1,29 @@
+# Secrets and local key material — never commit
+.private/
+*.key
+*.pem
+*mnemonic*
+*seed-phrase*
+
+# Local toolchain / source clones / caches
+toolchain/
+gno-source/
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Internal working notes (not part of the public package)
+SUBMISSION-DRAFT.md
+REPO-PACKAGE-CHECKLIST.md
+
+# Video intermediates and superseded cuts
+video/frames/
+video/final-frames/
+video/male-voice/
+video/build_*.py
+video/contact-sheet.jpg
+video/final-contact-sheet.jpg
+video/gnome-tavern-local-preview-2026-12-04.mp4
+video/bond-your-promise-onyx-demo-2026-12-04.mp4
+*.wav
+*.mp3
